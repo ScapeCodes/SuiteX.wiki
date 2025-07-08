@@ -11,6 +11,7 @@ SuiteX provides a robust set of commands for server control and gameplay managem
 | `suitex` | `/suitex` | `suitex.admin` |
 | `setspawn` | `/setspawn` | `suitex.command.setspawn` |
 | `spawn` | `/spawn` | `suitex.command.spawn` |
+| `speed` | `/speed` | `suitex.command.speed` |
 | `gamemode` | `/gamemode <mode> [player]` | `suitex.command.gamemode` |
 | `gm0` | `/gm0` | `suitex.command.gamemode.0` |
 | `gm1` | `/gm1` | `suitex.command.gamemode.1` |
