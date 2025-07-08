@@ -8,7 +8,7 @@ SuiteX provides a robust set of commands for server control and gameplay managem
 
 | **Label**   | **Usage**                        | **Permission**                    | **Aliases**                                       |
 |-------------|----------------------------------|-----------------------------------|--------------------------------------------------|
-| `suitex`    | `/suitex`                        | `suitex.admin`                    | –                                                |
+| `suitex`    | `/suitex`                        | `suitex.admin`                    | `sx`                                             |
 | `setspawn`  | `/setspawn`                      | `suitex.command.setspawn`         | –                                                |
 | `spawn`     | `/spawn`                         | `suitex.command.spawn`            | –                                                |
 | `speed`     | `/speed`                         | `suitex.command.speed`            | –                                                |
