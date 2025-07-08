@@ -2,7 +2,7 @@
 
 **SuiteX** is a powerful core plugin for [Minecraft](w) servers, designed to provide server owners with a wide range of commands, utilities, and server management tools — all in one package.
 
-> Supports **[Paper](w)** and **[Folia](w)** server types.
+> Supports **[Paper](https://papermc.io/downloads)** and **[Folia](https://papermc.io/downloads)** server types.
 
 ---
 
