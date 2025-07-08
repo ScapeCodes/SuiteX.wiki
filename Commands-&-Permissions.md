@@ -34,22 +34,10 @@ SuiteX provides a robust set of commands for server control and gameplay managem
 
 | **Node** | **Description** |
 |----------|-----------------|
-| `suitex.admin` | Grants access to SuiteX base commands and admin-level features |
-| `suitex.command.setspawn` | Allows the player to set the server spawn point |
-| `suitex.command.spawn` | Allows teleportation to the server spawn |
-| `suitex.command.gamemode` | Grants access to `/gamemode` command and aliases |
-| `suitex.command.gamemode.0` | Allows switching to Survival mode |
-| `suitex.command.gamemode.1` | Allows switching to Creative mode |
-| `suitex.command.gamemode.2` | Allows switching to Adventure mode |
-| `suitex.command.gamemode.3` | Allows switching to Spectator mode |
-| `suitex.command.midnight` | Sets time to midnight |
-| `suitex.command.night` | Sets time to night |
-| `suitex.command.day` | Sets time to day |
-| `suitex.command.noon` | Sets time to noon |
-| `suitex.command.rain` | Triggers rainy weather |
+| `suitex.creativemanager.bypass` | bypasses automatic creative changer prevention |
 
 ---
 
 ## 🧪 Notes
-- Permissions can be assigned via a permissions manager like [LuckPerms](w).
+- Permissions can be assigned via a permissions manager like LuckPerms.
 - Players without the appropriate permission will receive a default "no permission" message. (Editable in messages.yml)
