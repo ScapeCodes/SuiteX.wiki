@@ -35,6 +35,7 @@ SuiteX provides a robust set of commands for server control and gameplay managem
 | **Node** | **Description** |
 |----------|-----------------|
 | `suitex.creativemanager.bypass` | bypasses automatic creative changer prevention |
+| `suitex.exempt.mute` | bypasses chat when muted |
 
 ---
 
